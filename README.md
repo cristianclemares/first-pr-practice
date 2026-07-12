@@ -9,3 +9,7 @@ This repo exists to walk through: create a branch, make a small change, open a p
 ## Usage
 
 There isn't any code to run yet — this is just a starting point.
+
+## License
+
+This project has no license yet — all rights reserved by default.
